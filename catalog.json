@@ -1,0 +1,168 @@
+{
+  "Categories": [
+    {
+      "Name": "Windows Insider",
+      "Packs": [
+        {
+          "Name": "Годовщины программы Windows Insider",
+          "Wallpapers": [
+            {
+              "Title": "12-я годовщина",
+              "Variants": [
+                {
+                  "Name": "Серебро",
+                  "ColorHex": "#D8DCE3",
+                  "LightPreviewPath": "previews/WP12-LM.png",
+                  "DarkPreviewPath": "previews/WP12-DM.png",
+                  "LightImagePath": "wallpapers/WP12/WP12-LM.png",
+                  "DarkImagePath": "wallpapers/WP12/WP12-DM.png"
+                },
+                {
+                  "Name": "Голубой",
+                  "ColorHex": "#069eff",
+                  "LightPreviewPath": "previews/WP12-blue.png",
+                  "DarkPreviewPath": "wallpapers/WP12/WP12-DM-blue.png",
+                  "LightImagePath": "wallpapers/WP12/WP12-LM-blue.png",
+                  "DarkImagePath": "wallpapers/WP12/WP12-DM-blue.png"
+                },
+                {
+                  "Name": "Зеленый",
+                  "ColorHex": "#41ce55",
+                  "LightPreviewPath": "previews/WP12-green.png",
+                  "DarkPreviewPath": "wallpapers/WP12/WP12-DM-green.png",
+                  "LightImagePath": "wallpapers/WP12/WP12-LM-green.png",
+                  "DarkImagePath": "wallpapers/WP12/WP12-DM-green.png"
+                },
+                {
+                  "Name": "Оранжевый",
+                  "ColorHex": "#ff8300",
+                  "LightPreviewPath": "previews/WP12-orange.png",
+                  "DarkPreviewPath": "wallpapers/WP12/WP12-DM-orange.png",
+                  "LightImagePath": "wallpapers/WP12/WP12-LM-orange.png",
+                  "DarkImagePath": "wallpapers/WP12/WP12-DM-orange.png"
+                },
+                {
+                  "Name": "Фиолетовый",
+                  "ColorHex": "#b37bff",
+                  "LightPreviewPath": "previews/WP12-purple.png",
+                  "DarkPreviewPath": "wallpapers/WP12/WP12-DM-purple.png",
+                  "LightImagePath": "wallpapers/WP12/WP12-LM-purple.png",
+                  "DarkImagePath": "wallpapers/WP12/WP12-DM-purple.png"
+                }
+              ]
+            },
+            {
+              "Title": "11-я годовщина",
+              "LightPreviewPath": "previews/WIP.png",
+              "DarkPreviewPath": "wallpapers/WP11/WIP-Dark.png",
+              "LightImagePath": "wallpapers/WP11/WIP-Light.png",
+              "DarkImagePath": "wallpapers/WP11/WIP-Dark.png"
+            },
+            {
+              "Title": "10-я годовщина",
+              "LightPreviewPath": "previews/WW_win95_v004_post.png",
+              "DarkPreviewPath": "wallpapers/WP10/WW_win95_v004_dark_post.png",
+              "LightImagePath": "wallpapers/WP10/WW_win95_v004_light_post.png",
+              "DarkImagePath": "wallpapers/WP10/WW_win95_v004_dark_post.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Опал",
+      "Packs": [
+        {
+          "Name": "Опал",
+          "Wallpapers": [
+            {
+              "Title": "Голубой",
+              "LightPreviewPath": "previews/Opaline_blue_LM.jpg",
+              "DarkPreviewPath": "previews/Opaline_blue_DM.jpg",
+              "LightImagePath": "wallpapers/Opaline/Opaline_blue_LM.jpg",
+              "DarkImagePath": "wallpapers/Opaline/Opaline_blue_DM.jpg"
+            },
+            {
+              "Title": "Зеленый",
+              "LightPreviewPath": "previews/Opaline_green_LM.jpg",
+              "DarkPreviewPath": "previews/Opaline_green_DM.jpg",
+              "LightImagePath": "wallpapers/Opaline/Opaline_green_LM.jpg",
+              "DarkImagePath": "wallpapers/Opaline/Opaline_green_DM.jpg"
+            },
+            {
+              "Title": "Оранжевый",
+              "LightPreviewPath": "previews/Opaline_orange_LM.jpg",
+              "DarkPreviewPath": "previews/Opaline_orange_DM.jpg",
+              "LightImagePath": "wallpapers/Opaline/Opaline_orange_LM.jpg",
+              "DarkImagePath": "wallpapers/Opaline/Opaline_orange_DM.jpg"
+            },
+            {
+              "Title": "Фиолетовый",
+              "LightPreviewPath": "previews/Purple Opaline_LM.jpg",
+              "DarkPreviewPath": "previews/Purple Opaline_DM.jpg",
+              "LightImagePath": "wallpapers/Opaline/Purple Opaline_LM.jpg",
+              "DarkImagePath": "wallpapers/Opaline/Purple Opaline_DM.jpg"
+            },
+            {
+              "Title": "Желтый",
+              "LightPreviewPath": "previews/Yellow Opaline_LM.jpg",
+              "DarkPreviewPath": "previews/Yellow Opaline_DM.jpg",
+              "LightImagePath": "wallpapers/Opaline/Yellow Opaline_LM.jpg",
+              "DarkImagePath": "wallpapers/Opaline/Yellow Opaline_DM.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Windows со всего мира",
+      "Packs": [
+        {
+          "Name": "Работы сообщества Windows со всего мира",
+          "Wallpapers": [
+            {
+              "Title": "Caleb Wielhouwer 1",
+              "LightPreviewPath": "previews/WWE_Caleb_Wielhouwer_1.jpg",
+              "LightImagePath": "wallpapers/Expeditions/WWE_Caleb_Wielhouwer_1.jpg"
+            },
+            {
+              "Title": "Caleb Wielhouwer 2",
+              "LightPreviewPath": "previews/WWE_Caleb_Wielhouwer_2.jpg",
+              "LightImagePath": "wallpapers/Expeditions/WWE_Caleb_Wielhouwer_2.jpg"
+            },
+            {
+              "Title": "Zac Watson",
+              "LightPreviewPath": "previews/WWE_Zac_Watson_1.jpg",
+              "LightImagePath": "wallpapers/Expeditions/WWE_Zac_Watson_1.jpg"
+            },
+            {
+              "Title": "Kate Hook",
+              "LightPreviewPath": "previews/WWE_Kate_Hook_1.jpg",
+              "LightImagePath": "wallpapers/Expeditions/WWE_Kate_Hook_1.jpg"
+            },
+            {
+              "Title": "Justin Chochuett",
+              "LightPreviewPath": "previews/WWE_Justin_Chochuette_1.jpg",
+              "LightImagePath": "wallpapers/Expeditions/WWE_Justin_Chochuette_1.jpg"
+            },
+            {
+              "Title": "Frauke Hameister",
+              "LightPreviewPath": "previews/WWE_Frauke_Hameister_1.jpg",
+              "LightImagePath": "wallpapers/Expeditions/WWE_Frauke_Hameister_1.jpg"
+            },
+            {
+              "Title": "Kohki Yamaguchi",
+              "LightPreviewPath": "previews/WWE_Kohki_Yamaguchi_1.jpg",
+              "LightImagePath": "wallpapers/Expeditions/WWE_Kohki_Yamaguchi_1.jpg"
+            },
+            {
+              "Title": "Loic Lagarde",
+              "LightPreviewPath": "previews/WWE_Loic_Lagarde_1.jpg",
+              "LightImagePath": "wallpapers/Expeditions/WWE_Loic_Lagarde_1.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
