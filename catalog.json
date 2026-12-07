@@ -20,32 +20,32 @@
                 {
                   "Name": "Голубой",
                   "ColorHex": "#069eff",
-                  "LightPreviewPath": "previews/WP12-blue.png",
-                  "DarkPreviewPath": "wallpapers/WP12/WP12-DM-blue.png",
+                  "LightPreviewPath": "previews/WP12-LM-blue.png",
+                  "DarkPreviewPath": "previews/WP12-DM-blue.png",
                   "LightImagePath": "wallpapers/WP12/WP12-LM-blue.png",
                   "DarkImagePath": "wallpapers/WP12/WP12-DM-blue.png"
                 },
                 {
                   "Name": "Зеленый",
                   "ColorHex": "#41ce55",
-                  "LightPreviewPath": "previews/WP12-green.png",
-                  "DarkPreviewPath": "wallpapers/WP12/WP12-DM-green.png",
+                  "LightPreviewPath": "previews/WP12-LM-green.png",
+                  "DarkPreviewPath": "previews/WP12-DM-green.png",
                   "LightImagePath": "wallpapers/WP12/WP12-LM-green.png",
                   "DarkImagePath": "wallpapers/WP12/WP12-DM-green.png"
                 },
                 {
                   "Name": "Оранжевый",
                   "ColorHex": "#ff8300",
-                  "LightPreviewPath": "previews/WP12-orange.png",
-                  "DarkPreviewPath": "wallpapers/WP12/WP12-DM-orange.png",
+                  "LightPreviewPath": "previews/WP12-LM-orange.png",
+                  "DarkPreviewPath": "previews/WP12-DM-orange.png",
                   "LightImagePath": "wallpapers/WP12/WP12-LM-orange.png",
                   "DarkImagePath": "wallpapers/WP12/WP12-DM-orange.png"
                 },
                 {
                   "Name": "Фиолетовый",
                   "ColorHex": "#b37bff",
-                  "LightPreviewPath": "previews/WP12-purple.png",
-                  "DarkPreviewPath": "wallpapers/WP12/WP12-DM-purple.png",
+                  "LightPreviewPath": "previews/WP12-LM-purple.png",
+                  "DarkPreviewPath": "previews/WP12-DM-purple.png",
                   "LightImagePath": "wallpapers/WP12/WP12-LM-purple.png",
                   "DarkImagePath": "wallpapers/WP12/WP12-DM-purple.png"
                 }
@@ -54,14 +54,14 @@
             {
               "Title": "11-я годовщина",
               "LightPreviewPath": "previews/WIP.png",
-              "DarkPreviewPath": "wallpapers/WP11/WIP-Dark.png",
+              "DarkPreviewPath": "previews/WIP-Dark.png",
               "LightImagePath": "wallpapers/WP11/WIP-Light.png",
               "DarkImagePath": "wallpapers/WP11/WIP-Dark.png"
             },
             {
               "Title": "10-я годовщина",
               "LightPreviewPath": "previews/WW_win95_v004_post.png",
-              "DarkPreviewPath": "wallpapers/WP10/WW_win95_v004_dark_post.png",
+              "DarkPreviewPath": "previews/WW_win95_v004_dark_post.png",
               "LightImagePath": "wallpapers/WP10/WW_win95_v004_light_post.png",
               "DarkImagePath": "wallpapers/WP10/WW_win95_v004_dark_post.png"
             }
